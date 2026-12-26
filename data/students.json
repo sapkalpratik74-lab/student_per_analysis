@@ -1,1 +1,69 @@
-[]
+[
+    {
+        "roll_no": "01",
+        "name": "pratik sanjay sapkal",
+        "marks": {
+            "data structure": 75,
+            "communication skill": 77,
+            "math": 67
+        }
+    },
+    {
+        "roll_no": "2",
+        "name": "suhas kulkarni",
+        "marks": {
+            "data structure": 78,
+            "communication skill": 88,
+            "math": 56
+        }
+    },
+    {
+        "roll_no": "3",
+        "name": "rohan murkute",
+        "marks": {
+            "data structure": 80,
+            "communication skill": 79,
+            "math": 77
+        }
+    },
+    {
+        "roll_no": "4",
+        "name": "rohit salunke",
+        "marks": {
+            "data structure": 77,
+            "communication skill": 70,
+            "math": 73
+        }
+    },
+    {
+        "roll_no": "5",
+        "name": "ashish gaikwad",
+        "marks": {
+            "data structure": 56,
+            "communication skill": 88,
+            "math": 60,
+            "java": 78
+        }
+    },
+    {
+        "roll_no": "6",
+        "name": "riya rawat",
+        "marks": {
+            "data structure": 77,
+            "communication skill": 83,
+            "math": 75,
+            "java": 78
+        }
+    },
+    {
+        "roll_no": "7",
+        "name": "prachi shinde",
+        "marks": {
+            "data structure": 74,
+            "communication skill": 78,
+            "math": 90,
+            "operating system": 71,
+            "java": 70
+        }
+    }
+]
